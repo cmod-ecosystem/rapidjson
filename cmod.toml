@@ -1,36 +1,17 @@
+# cmod manifest for RapidJSON (https://github.com/Tencent/rapidjson): a
+# header-only library, so `cmod build` compiles nothing, and a package that
+# depends on it gets include/ on its include path.
 [package]
 name = "rapidjson"
-version = "0.1.0"
-edition = "2023"
-authors = []
-
-[module]
-name = "com.github.cmod_ecosystem.rapidjson"
-root = "src/lib.cppm"
-
-[dependencies]
-
-[dev-dependencies]
-
-[build-dependencies]
-
-[features]
-
-[compat]
-cpp = ">=11"
-platforms = []
+version = "1.1.0"
+description = "A fast JSON parser/generator for C++ with both SAX/DOM style API"
+authors = ["Tencent"]
+license = "MIT"
 
 [toolchain]
 compiler = "clang"
-cxx_standard = "11"
+cxx_standard = "17"
 
 [build]
 type = "static-lib"
-parallel = true
-incremental = true
-include_dirs = []
-extra_flags = []
-sources = []
-exclude = []
-
-[target]
+include_dirs = ["include"]
